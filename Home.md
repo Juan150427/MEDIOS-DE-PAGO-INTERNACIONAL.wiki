@@ -1,0 +1,1 @@
+Welcome to the MEDIOS-DE-PAGO-INTERNACIONAL wiki!
